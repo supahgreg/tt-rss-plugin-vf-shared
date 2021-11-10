@@ -1,9 +1,6 @@
 <?php
 class VF_Shared extends Plugin {
 
-	/* @var PluginHost $host */
-	private $host;
-
 	function about() {
 		return array(null,
 			"Feed for all articles actively shared by URL",
@@ -12,8 +9,6 @@ class VF_Shared extends Plugin {
 	}
 
 	function init($host) {
-		$this->host = $host;
-
 		$host->add_feed(-1, __("Shared articles"), 'link', $this);
 	}
 
